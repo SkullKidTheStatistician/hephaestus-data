@@ -1132,6 +1132,7 @@ dependencies = [
  "chrono",
  "parquet",
  "polars 0.55.2",
+ "regex",
  "tempfile",
 ]
 
